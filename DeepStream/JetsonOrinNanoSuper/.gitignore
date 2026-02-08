@@ -1,0 +1,6 @@
+venv/
+DeepStream-Yolo/
+*.pt
+*.onnx
+*.onnx.data
+*.engine
